@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeri Ar Rijal</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+header{
+    background:#0F5132;
+    color:white;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:white;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.hero{
+    background:linear-gradient(rgba(15,81,50,.8), rgba(15,81,50,.8)),
+    url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#D4AF37;
+    color:black;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    color:#0F5132;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.about{
+    text-align:center;
+    line-height:1.8;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.card h3{
+    color:#0F5132;
+    margin-bottom:10px;
+}
+
+.keunggulan{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.item{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.contact{
+    background:#0F5132;
+    color:white;
+    text-align:center;
+}
+
+.contact a{
+    color:#D4AF37;
+    text-decoration:none;
+}
+
+footer{
+    background:#08351f;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    border-radius:50px;
+    font-weight:bold;
+    box-shadow:0 3px 10px rgba(0,0,0,.3);
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="logo.png" alt="Logo">
+        <div>
+            <h2>Galeri Ar Rijal</h2>
+            <small>Toko Pakaian Muslim</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#produk">Produk</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Galeri Ar Rijal</h1>
+    <p>Pusat Pakaian Muslim Berkualitas dan Terpercaya</p>
+
+    <a class="btn"
+    href="https://wa.me/628xxxxxxxxxx">
+    Hubungi Kami
+    </a>
+</section>
+
+<section id="tentang">
+    <h2 class="section-title">Tentang Kami</h2>
+
+    <div class="about">
+        <p>
+        Galeri Ar Rijal adalah toko pakaian muslim yang menyediakan berbagai
+        kebutuhan busana muslim pria, wanita, dan anak-anak.
+        Kami berkomitmen menghadirkan produk berkualitas,
+        nyaman digunakan, dan sesuai dengan nilai-nilai islami.
+        </p>
+    </div>
+</section>
+
+<section id="produk">
+    <h2 class="section-title">Produk Kami</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Baju Koko</h3>
+            <p>Berbagai model koko modern dan klasik.</p>
+        </div>
+        </div class="card">
+            <h3>Pulpen Bleve</h3>
+            <p>Rp3.000</p>
+        </div>
+
+        <div class="card">
+            <h3>Gamis</h3>
+            <p>Gamis berkualitas dengan desain elegan.</p>
+        </div>
+
+        <div class="card">
+            <h3>Peci</h3>
+            <p>Peci nasional dan peci premium.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sarung</h3>
+            <p>Sarung berkualitas untuk ibadah dan aktivitas sehari-hari.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Keunggulan Kami</h2>
+
+    <div class="keunggulan">
+
+        <div class="item">
+            ✅ Produk Berkualitas
+        </div>
+
+        <div class="item">
+            ✅ Harga Terjangkau
+        </div>
+
+        <div class="item">
+            ✅ Pelayanan Ramah
+        </div>
+
+        <div class="item">
+            ✅ Produk Selalu Update
+        </div>
+
+        <div class="item">
+            ✅ Belanja Mudah
+        </div>
+
+        <div class="item">
+            ✅ Terpercaya
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="kontak">
+    <h2 class="section-title" style="color:white;">
+        Hubungi Kami
+    </h2>
+
+    <p><strong>WhatsApp:</strong></p>
+    <p>628xxxxxxxxxx</p>
+
+    <br>
+
+    <p><strong>Instagram:</strong></p>
+    <p>@galeriarrijal</p>
+
+    <br>
+
+    <p><strong>Alamat:</strong></p>
+    <p>Masukkan alamat toko Anda di sini</p>
+
+</section>
+
+<footer>
+    © 2026 Galeri Ar Rijal. Semua Hak Dilindungi.
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/628xxxxxxxxxx">
+💬 WhatsApp
+</a>
+
+</body>
+</html>
